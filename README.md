@@ -137,8 +137,7 @@ time.html
 </html>
 
 ## OUTPUT
-<img width="1356" height="624" alt="WhatsApp Image 2026-12-02 at 10 32 53 PM" src="https://github.com/user-attachments/assets/698a2fd3-4755-46dc-8704-d7c0e5f09883" />
-
+<img width="1280" height="583" alt="WhatsApp Image 2026-12-02 at 10 45 17 PM" src="https://github.com/user-attachments/assets/b059e034-7169-4cae-95d1-a49bdf7d1ea2" />
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
