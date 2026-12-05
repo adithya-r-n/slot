@@ -26,7 +26,7 @@ Execute the program using runserver command.
 
 ## PROGRAM
 time.html 
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -86,7 +86,7 @@ time.html
       <td><b>29 Dec 2026</b></td>
       <td>Tuesday</td>
       <td>19CSE301</td>
-      <td>Computer Architecture</td>
+      <td>Communicative English</td>
       <td>9:30 AM - 12:30 PM</td>
     </tr>
   </tbody>
@@ -135,7 +135,7 @@ time.html
 
 </body>
 </html>
-
+```
 ## OUTPUT
 <img width="1280" height="583" alt="WhatsApp Image 2026-12-02 at 10 45 17 PM" src="https://github.com/user-attachments/assets/b059e034-7169-4cae-95d1-a49bdf7d1ea2" />
 
